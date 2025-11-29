@@ -1,0 +1,32 @@
+### Arquivo de requisições para VS Code REST Client
+# Instruções rápidas:
+# - Defina a variável `baseUrl` abaixo para o endereço onde sua API estará rodando.
+# - Abra este arquivo no VS Code com a extensão "REST Client" para enviar requisições com um clique.
+# - Você também pode usar `curl` a partir da linha de comando (exemplos abaixo).
+
+@baseUrl = http://localhost:5000
+
+### Get root (rota criada pelo template)
+GET {{baseUrl}}/
+
+### Get root com query string
+GET {{baseUrl}}/?name=Zeferini
+
+### POST exemplo (endpoint de exemplo — adicione no servidor se quiser testar)
+POST {{baseUrl}}/echo
+Content-Type: application/json
+
+{
+  "message": "Olá do REST Client"
+}
+
+### Exemplo de requisição com cabeçalho customizado
+GET {{baseUrl}}/
+Accept: text/plain
+
+### Comandos curl equivalentes (use no terminal)
+# curl GET
+# curl "http://localhost:5000/"
+# curl "http://localhost:5000/?name=Zeferini"
+# curl POST JSON (substitua /echo por um endpoint real)
+# curl -X POST http://localhost:5000/echo -H "Content-Type: application/json" -d '{"message":"Olá"}'

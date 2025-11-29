@@ -1,0 +1,45 @@
+# Build output
+bin/
+obj/
+
+# VS/IDE files
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# Runtime
+*.pid
+*.seed
+
+# macOS
+.DS_Store
+
+# dotenv
+.env
+
+# Rider caches
+.idea/
+
+# Dotnet publish output
+publish/
+
+# database
+*.db
+*.sqlite

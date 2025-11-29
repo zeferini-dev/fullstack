@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2-back", "2-back", "{9D097319-E86E-3DC2-E302-6061F65ADEE2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "net", "net", "{F8AA5FCE-D1EE-2C54-5F8E-6CC81EEEFCB9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "api", "api", "{E5A3933F-6344-2613-2649-821CA86DFD9F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cmd", "2-back\net\api\cmd\cmd.csproj", "{AFB04237-6EE7-4E72-5DD9-F4C6D510532B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AFB04237-6EE7-4E72-5DD9-F4C6D510532B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFB04237-6EE7-4E72-5DD9-F4C6D510532B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFB04237-6EE7-4E72-5DD9-F4C6D510532B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFB04237-6EE7-4E72-5DD9-F4C6D510532B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F8AA5FCE-D1EE-2C54-5F8E-6CC81EEEFCB9} = {9D097319-E86E-3DC2-E302-6061F65ADEE2}
+		{E5A3933F-6344-2613-2649-821CA86DFD9F} = {F8AA5FCE-D1EE-2C54-5F8E-6CC81EEEFCB9}
+		{AFB04237-6EE7-4E72-5DD9-F4C6D510532B} = {E5A3933F-6344-2613-2649-821CA86DFD9F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE82E0A2-6FA4-4A1C-8764-F5742F05673C}
+	EndGlobalSection
+EndGlobal
